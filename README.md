@@ -78,3 +78,23 @@ Estoy en el inicio de mi carrera como desarrollador, trabajando en proyectos edu
 - [ ] Desarrollar proyectos con Machine Learning
 - [ ] Contribuir a proyectos open source
 - [ ] Especializarme en IA y análisis de datos
+
+# 📞 FOOTER
+
+## 📫 Conecta Conmigo
+
+<div align="center">
+  <a href="mailto:betoalzu12@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+  </a>
+  <a href="https://www.linkedin.com/in/alberto-alvarez-zubillaga-1a66bb2a8/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/betoalzu">
+    <img src="https://img.shields.io/badge/GitHub-333333?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</div>
+
+---
+
+💡 *"Los grandes desarrolladores se crean practicando constantemente"* - En construcción 🏗️
