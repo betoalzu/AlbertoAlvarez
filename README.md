@@ -1,4 +1,4 @@
-# 📌 HEADER
+<h1 align="left" style="color: #00D9FF; font-size: 2.5em; margin-bottom: 20px;">📌 HEADER</h1>
 
 <div style="background: linear-gradient(135deg, #0f172a 0%, #1a2a4d 100%); padding: 40px 20px; border-radius: 10px; margin-bottom: 20px;">
   <h1 align="center">
@@ -14,3 +14,67 @@
 
 ---
 
+<h2 style="color: #00D9FF; font-size: 2em; border-bottom: 2px solid #00D9FF; padding-bottom: 10px;">📖 BODY</h2>
+
+## 🚀 Sobre mí
+
+- 🎓 **Estudiante de Bootcamp** en 4Geeks Academy - Ingeniería en Inteligencia Artificial
+- 💻 Aprendiendo a construir soluciones web modernas
+- 🤖 Interesado en IA, Machine Learning y desarrollo de aplicaciones inteligentes
+- 🌱 Siempre aprendiendo y explorando nuevas tecnologías
+- 🎯 Mi objetivo es convertirme en un desarrollador full stack con especialización en IA
+
+## 💻 Habilidades Técnicas
+
+**Frontend:**
+- HTML5
+- CSS3
+- JavaScript
+
+**Herramientas y Versioning:**
+- Git & GitHub
+
+**En desarrollo:**
+- Python (para IA/ML)
+- Framworks de IA y Machine Learning
+
+## 🌟 Especialidades en IA & ML
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Python-FFD43B?style=flat-square&logo=python&logoColor=black" alt="Python"/>
+  <img src="https://img.shields.io/badge/Machine%20Learning-blue?style=flat-square" alt="Machine Learning"/>
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
+  <img src="https://img.shields.io/badge/AI-FFD700?style=flat-square" alt="Artificial Intelligence"/>
+</div>
+
+## 📖 Actualmente Aprendiendo
+
+- 🔬 Fundamentos de Machine Learning
+- 🧠 Redes Neuronales Artificiales
+- 📊 Análisis de Datos con Python
+- 🤖 Procesamiento de Lenguaje Natural
+- 🎯 Deep Learning
+
+## 📊 Mis Estadísticas
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=betoalzu&show_icons=true&theme=tokyonight" alt="GitHub Stats" width="48%"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=betoalzu&theme=tokyonight" alt="GitHub Streak" width="48%"/>
+</div>
+
+## 📚 Formación Actual
+
+- **Bootcamp:** 4Geeks Academy
+- **Especialidad:** Ingeniería en Inteligencia Artificial
+- **Enfoque:** Desarrollo web + IA
+
+## 📈 Mi Trayectoria
+
+Estoy en el inicio de mi carrera como desarrollador, trabajando en proyectos educativos y construyendo una base sólida en programación y machine learning.
+
+## 🎯 Próximas Metas
+
+- [ ] Completar bootcamp en ingeniería de IA
+- [ ] Desarrollar proyectos con Machine Learning
+- [ ] Contribuir a proyectos open source
+- [ ] Especializarme en IA y análisis de datos
