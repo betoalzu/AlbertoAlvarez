@@ -58,8 +58,8 @@
 ## 📊 Mis Estadísticas
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=betoalzu&show_icons=true&theme=tokyonight" alt="GitHub Stats" width="48%"/>
-  <img src="https://streak-stats.demolab.com?user=betoalzu&theme=tokyonight" alt="GitHub Streak" width="48%"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=betoalzu&show_icons=true&theme=tokyonight&cache_seconds=21600" alt="GitHub Stats" width="48%"/>
+  <img src="https://streak-stats.demolab.com/?user=betoalzu&theme=tokyonight&cache_seconds=21600" alt="GitHub Streak" width="48%"/>
 </div>
 
 ## 📚 Formación Actual
