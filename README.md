@@ -3,7 +3,7 @@
 <div style="background: linear-gradient(135deg, #0f172a 0%, #1a2a4d 100%); padding: 40px 20px; border-radius: 10px; margin-bottom: 20px;">
   <h1 align="center">
     <a href="https://git.io/typing-svg">
-      <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=¡Hola!+Soy+Alberto+Álvarez+👋;Futuro+Ingeniero+en+IA+🤖;Desarrollador+Web+💻" alt="Typing SVG" />
+      <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=¡Hola!+Soy+Alberto+Álvarez+👋;Ingeniero+en+IA+🤖;Full+stack+developer💻" alt="Typing SVG" />
     </a>
   </h1>
 </div>
@@ -16,44 +16,26 @@
 
 <h2 style="color: #00D9FF; font-size: 2em; border-bottom: 2px solid #00D9FF; padding-bottom: 10px;">📖 BODY</h2>
 
-## 🚀 Sobre mí
+### 🚀 Sobre mí
+* Graduado en el bootcamp de ingeniería de software e inteligencia artificial de **4Geeks Academy**.
+* Enfoque práctico en la construcción de aplicaciones web modernas, arquitecturas limpias e integración de modelos de lenguaje e IA.
+* Actualmente enfocado en ampliar mi experiencia profesional en el sector tecnológico, preparándome para aportar valor desde el primer día.
 
-- 🎓 **Estudiante de Bootcamp** en 4Geeks Academy - Ingeniería en Inteligencia Artificial
-- 💻 Aprendiendo a construir soluciones web modernas
-- 🤖 Interesado en IA, Machine Learning y desarrollo de aplicaciones inteligentes
-- 🌱 Siempre aprendiendo y explorando nuevas tecnologías
-- 🎯 Mi objetivo es convertirme en un desarrollador full stack con especialización en IA
+### 💻 Stack Tecnológico
 
-## 💻 Habilidades Técnicas
-
-**Frontend:**
-- HTML5
-- CSS3
-- JavaScript
-
-**Herramientas y Versioning:**
-- Git & GitHub
-
-**En desarrollo:**
-- Python (para IA/ML)
-- Framworks de IA y Machine Learning
+* **Lenguajes:** Python, JavaScript, TypeScript
+* **Frontend:** React.js, Next.js, Tailwind CSS
+* **Backend & APIs:** Node.js, REST APIs
+* **Herramientas & DevOps:** Git, GitHub, Docker
+* **Inteligencia Artificial & Automatización:** Machine Learning, Workflow Automation (n8n, Make, Ollama)
 
 ## 🌟 Especialidades en IA & ML
 
 <div align="center">
   <img src="https://img.shields.io/badge/Python-FFD43B?style=flat-square&logo=python&logoColor=black" alt="Python"/>
   <img src="https://img.shields.io/badge/Machine%20Learning-blue?style=flat-square" alt="Machine Learning"/>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
   <img src="https://img.shields.io/badge/AI-FFD700?style=flat-square" alt="Artificial Intelligence"/>
 </div>
-
-## 📖 Actualmente Aprendiendo
-
-- 🔬 Fundamentos de Machine Learning
-- 🧠 Redes Neuronales Artificiales
-- 📊 Análisis de Datos con Python
-- 🤖 Procesamiento de Lenguaje Natural
-- 🎯 Deep Learning
 
 ## 📊 Mis Estadísticas
 
@@ -68,17 +50,19 @@
 - **Especialidad:** Ingeniería en Inteligencia Artificial
 - **Enfoque:** Desarrollo web + IA
 
-## 📈 Mi Trayectoria
+### 🎯 Próximas metas
 
-Estoy en el inicio de mi carrera como desarrollador, trabajando en proyectos educativos y construyendo una base sólida en programación y machine learning.
+* **Consolidación profesional:** Incorporarme a un equipo técnico en España donde pueda aportar valor inmediato como Junior Software & AI Engineer, aplicando mi stack en Python, React y automatización de procesos.
+* **Crecimiento continuo:** Ampliar mis competencias en despliegue de modelos locales e integración avanzada de flujos de trabajo con herramientas de automatización.
+* **Evolución a largo plazo:** Adquirir una sólida experiencia en el sector tecnológico europeo para, en el futuro, fundar una agencia de automatización y B2B orientada a la optimización de procesos empresariales.
 
-## 🎯 Próximas Metas
+---
 
-- [ ] Completar bootcamp en ingeniería de IA
-- [ ] Desarrollar proyectos con Machine Learning
-- [ ] Contribuir a proyectos open source
-- [ ] Especializarme en IA y análisis de datos
+### 🛤️ Trayectoria
 
+* **Formación técnica especializada:** Cursaje y finalización del bootcamp de ingeniería de software e inteligencia artificial en 4Geeks Academy, adquiriendo experiencia práctica mediante el desarrollo de aplicaciones web full-stack y sistemas automatizados de análisis.
+* **Proyectos y desarrollo práctico:** Creación de soluciones web interactivas conectadas a APIs externas y herramientas de automatización de flujos de trabajo (n8n, Make), gestionando repositorios y control de versiones con Git y GitHub.
+* **Experiencia en entornos dinámicos:** Desarrollo de habilidades transversales y orientación al cliente a través de experiencias previas en el sector de atención y servicios, fortaleciendo la capacidad de adaptación, comunicación y trabajo en equipo.
 # 📞 FOOTER
 
 ## 📫 Conecta Conmigo
@@ -87,7 +71,7 @@ Estoy en el inicio de mi carrera como desarrollador, trabajando en proyectos edu
   <a href="mailto:betoalzu12@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
-  <a href="https://www.linkedin.com/in/alberto-alvarez-zubillaga-1a66bb2a8/">
+  <a href="https://www.linkedin.com/in/albertoalvarezzubillaga/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://github.com/betoalzu">
@@ -97,4 +81,4 @@ Estoy en el inicio de mi carrera como desarrollador, trabajando en proyectos edu
 
 ---
 
-💡 *"Los grandes desarrolladores se crean practicando constantemente"* - En construcción 🏗️
+💡 *"Los grandes desarrolladores se crean practicando constantemente"* 
